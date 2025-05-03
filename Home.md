@@ -1,4 +1,3 @@
-TECHIN 510 Project Development Progress
 Date: May 2, 2025
 
 *Feature Review and Progress*
